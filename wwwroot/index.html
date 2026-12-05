@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>TaskManager</title>
+	<link rel="stylesheet" href="/style.css?v=5">
+</head>
+<body>
+
+	<div class="container">
+
+		<!-- Menu lateral -->
+		<aside class="sidebar">
+			<h2>TaskManager</h2>
+
+			<nav>
+				<a href="#" class="active">Minhas tarefas</a>
+			</nav>
+		</aside>
+
+		<!-- Conteúdo principal -->
+		<main class="main-content">
+
+			<header class="header">
+				<div>
+					<h1>Minhas tarefas</h1>
+					<p>Organize seu dia e acompanhe seu progresso.</p>
+				</div>
+			</header>
+
+			<!-- Indicadores -->
+			<section class="stats">
+
+				<div class="stat-card">
+					<h3>Total de tarefas</h3>
+					<span id="totalTasks">0</span>
+				</div>
+
+				<div class="stat-card">
+					<h3>Concluídas</h3>
+					<span id="completedTasks">0</span>
+				</div>
+
+				<div class="stat-card">
+					<h3>Pendentes</h3>
+					<span id="pendingTasks">0</span>
+				</div>
+
+			</section>
+
+			<!-- Formulário de cadastro -->
+			<section class="task-form-section">
+				<h2>Adicionar nova tarefa</h2>
+
+				<form id="taskForm">
+
+					<div class="form-group">
+						<label for="titleInput">Título</label>
+						<input type="text"
+							   id="titleInput"
+							   placeholder="Digite o título da tarefa"
+							   maxlength="100"
+							   required>
+					</div>
+
+					<div class="form-group">
+						<label for="descriptionInput">Descrição</label>
+						<textarea id="descriptionInput"
+								  placeholder="Descreva sua tarefa"
+								  maxlength="500"></textarea>
+					</div>
+
+					<div class="form-group">
+						<label for="dueDateInput">Data de vencimento</label>
+						<input type="date" id="dueDateInput">
+					</div>
+
+					<button type="submit">Adicionar tarefa</button>
+
+				</form>
+			</section>
+
+			<!-- Lista de tarefas -->
+			<section class="tasks-section">
+
+				<div class="tasks-header">
+					<h2>Minhas tarefas</h2>
+
+					<div class="filters">
+						<button type="button" class="active" data-filter="all">
+							Todas
+						</button>
+
+						<button type="button" data-filter="pending">
+							Pendentes
+						</button>
+
+						<button type="button" data-filter="completed">
+							Concluídas
+						</button>
+					</div>
+				</div>
+
+				<div id="taskList">
+					<p>Nenhuma tarefa cadastrada.</p>
+				</div>
+
+			</section>
+
+		</main>
+
+	</div>
+
+	<script src="/script.js?v=12"></script>
+
+</body>
+</html>
